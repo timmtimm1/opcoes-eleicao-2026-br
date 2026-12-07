@@ -19,11 +19,11 @@
     },
     "ITUB4": {
       "spot": 40.81,
-      "iv": 42
+      "iv": 46
     },
     "BBDC4": {
       "spot": 14.34,
-      "iv": 48
+      "iv": 52
     }
   },
   "notes": {
@@ -31,9 +31,9 @@
     "iv": "estimativa — NAO e atualizada pelo GitHub Actions; ajustada manualmente ou pela rotina Claude semanal"
   },
   "research": {
-    "asof": "23/11/2026",
-    "polymarket": "Mercado de apostas já resolvido — sem novidade nova. O Polymarket ('Brazil Presidential Election') tinha Flávio Bolsonaro como favorito claro a poucos dias da eleição (~77-79% x Lula ~22-23% em 19/10), chegando a ~86-88% x 12-13% em meados de outubro. Lula venceu o 2º turno (25/10) — um dos maiores 'misses' do ciclo eleitoral para os mercados de predição",
-    "polls": "Sem pesquisa eleitoral nova. O foco político-fiscal que começou em 03-07/11 se arrasta: a escolha do ministro da Fazenda do 4º mandato de Lula chega à 3ª semana sem definição. Lula voltou da COP31/Cúpula da Asean em 16/11 para decidir, e a lista de cotados cresceu de 2 para 4 nomes (G1/Metrópoles, 13/11): o ministro do Planejamento Bruno Moretti entrou ao lado de Geraldo Alckmin e do governador reeleito do Piauí, Rafael Fonteles; Dario Durigan (interino desde mar/26) segue sem confirmação de saída ou permanência. Nenhum nome anunciado até o fechamento desta rotina (23/11)",
-    "ibov_vix": "Sem print público novo e confirmado do VXBR para novembro (nenhuma fonte com data confiável localizada) — mantemos a leitura anterior como referência. O Ibovespa, por outro lado, mostrou apetite por risco voltando: fez recorde em 11/11 (~172.060 pts, +6,79% no ano) antes de ceder para ~169.295 pts (16/11) e ~166.376 pts (20/11, ver cotação automática) — leitura de consolidação/realização de lucro enquanto se espera o nome do ministro, não um sinal novo de estresse. Mantemos tickers.iv inalterados esta rotina por falta de catalisador quantitativo novo; o pano de fundo do Citi (rebaixamento de BBAS3/BBDC4 em 27/10) segue válido"
+    "asof": "07/12/2026",
+    "polymarket": "Mercado já resolvido havia tempo, sem novidade nesta rotina. Confirmado por fontes de imprensa: Lula venceu o 2º turno (25/10) com 51,8% x 48,2% dos votos oficiais — o Polymarket ('Brazil Presidential Election') chegou a dar a Flávio Bolsonaro ~77-88% de chance nos dias/semanas anteriores, um dos maiores 'misses' do ciclo eleitoral para mercados de predição",
+    "polls": "Fim da novela ministerial que se arrastava desde 03/11: Lula confirmou Luiz Carlos Trabuco (ex-presidente do Bradesco) como ministro da Fazenda do 4º mandato a partir de 2027, anunciado em 26-27/11, encerrando a disputa entre Trabuco, Geraldo Alckmin, Bruno Moretti e Rafael Fonteles. Dario Durigan permanece interino até a posse, dividindo decisões com o indicado. Reação inicial do mercado foi forte e positiva — mas em 02/12 o Ibovespa cedeu 2,08% (a 174.631 pts) depois de Trabuco defender manutenção de metas fiscais e de políticas sociais ao mesmo tempo, sinal de que o mercado está testando a credibilidade da promessa antes da posse",
+    "ibov_vix": "Sem print público de VXBR localizado novamente nesta rotina. Como proxy de vol realizada: o 'efeito Trabuco' gerou um dos movimentos mais fortes do ano no dia da confirmação (Ibovespa chegou a subir >4-6%, bancos e B3 na frente — BBAS3 saltou >11% numa sessão, DI de 10 anos caiu de 15,2% para 14,2%, dólar recuou para ~R$5,74-5,80), seguido de reversão parcial em 02/12 (-2,08%). Esse vaivém sugere vol setorial elevada em bancos no curto prazo; ajustamos tickers.iv de ITUB4 (42→46) e BBDC4 (48→52) para refletir isso. Mantivemos IBOV/PETR4/BBAS3 inalterados — já carregam IV elevada do pano de fundo anterior (Citi, 27/10) e não há catalisador direcional adicional claro para eles nesta semana"
   }
 }
