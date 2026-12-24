@@ -1,28 +1,28 @@
 {
-  "updated": "23/12/2026 15:11 BRT  (2026-12-23T18:11Z)",
+  "updated": "23/12/2026 22:26 BRT  (2026-12-24T01:26Z)",
   "source": "Yahoo Finance / brapi.dev via GitHub Actions [yahoo]",
   "chips": {
-    "ibov": "~167.034"
+    "ibov": "~166.987"
   },
   "tickers": {
     "IBOV": {
-      "spot": 167034.0,
+      "spot": 166987.0,
       "iv": 62
     },
     "PETR4": {
-      "spot": 40.99,
+      "spot": 41.04,
       "iv": 78
     },
     "BBAS3": {
-      "spot": 14.55,
+      "spot": 14.44,
       "iv": 80
     },
     "ITUB4": {
-      "spot": 39.22,
+      "spot": 39.23,
       "iv": 46
     },
     "BBDC4": {
-      "spot": 14.17,
+      "spot": 14.22,
       "iv": 52
     }
   },
